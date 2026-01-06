@@ -113,9 +113,9 @@ This approach is recommended if you want full control over every component.
 <h2>Navigation</h2>
 
 <ul>
-  <li><a href="../Home">Wiki Home</a></li>
-  <li><a href="../Supported-Distributions">Supported Distributions</a></li>
-  <li><a href="../Packages">Packages</a></li>
-  <li><a href="../Logs,-Errors,-and-Bugs">Logs, Errors, and Bugs</a></li>
-  <li><a href="../Support">Support</a></li>
+  <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/Home">Wiki Home</a></li>
+  <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/Supported-Distributions/Supported-Distributions">Supported Distributions</a></li>
+  <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/Packages/Packages">Packages</a></li>
+  <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/Logs,-Errors,-and-Bugs/Logs,-Errors,-and-Bugs">Logs, Errors, and Bugs</a></li>
+  <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/Support/Support">Support</a></li>
 </ul>
