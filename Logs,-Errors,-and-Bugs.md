@@ -1,7 +1,7 @@
 <h1>Logs, Errors, and Bugs</h1>
 
 <p>
-This page explains how logging works in Hyprland Rice, how to interpret common
+This page explains how logging works in Hyprland-Rice, how to interpret common
 messages, and how to report issues properly.
 </p>
 
@@ -169,4 +169,23 @@ Hyprland-Rice does not provide support for:
 </p>
 
 <ul>
-  <li>Runnin
+  <li>Running the installer on unsupported distributions</li>
+  <li>Manually modified installer scripts</li>
+  <li>Heavily customized systems without logs</li>
+</ul>
+
+<p>
+This helps keep support manageable and effective.
+</p>
+
+<hr>
+
+<h2>Navigation</h2>
+
+<ul>
+  <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/Home">Wiki Home</a></li>
+  <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/Installation-Guide/Installation">Installation</a></li>
+  <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/Packages/Packages">Packages</a></li>
+  <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/Supported-Distributions/Supported-Distributions">Supported Distributions</a></li>
+  <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/Support/Support">Support</a></li>
+</ul>
