@@ -231,9 +231,9 @@ Refer to the NixOS and Gentoo installation pages for details.
 <h2>Navigation</h2>
 
 <ul>
-  <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/Home">Wiki Home</a></li>
-  <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/Installation---Guide">Installation</a></li>
-  <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/Support/Supported-Distributions">Supported Distributions</a></li>
+  <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/">Wiki Home</a></li>
+  <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/Installation-Guide">Installation</a></li>
+  <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/Supported-Distributions/Supported-Distributions">Supported Distributions</a></li>
   <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/Logs,-Errors,-and-Bugs/Logs,-Errors,-and-Bugs">Logs, Errors, and Bugs</a></li>
-  <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/Support/Support/Support">Support</a></li>
+  <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/Support/Support">Support</a></li>
 </ul>
