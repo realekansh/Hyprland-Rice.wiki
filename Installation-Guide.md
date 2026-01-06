@@ -88,11 +88,11 @@ For full, clear-cut installation steps, follow the guide for your distribution:
 </p>
 
 <ul>
-  <li><a href="../Installation-Arch-Linux">Arch Linux / Manjaro</a></li>
-  <li><a href="../Installation-Fedora">Fedora / Red Hat based</a></li>
-  <li><a href="../Installation-openSUSE">openSUSE</a></li>
-  <li><a href="../Installation-NixOS">NixOS</a></li>
-  <li><a href="../Installation-Gentoo">Gentoo</a></li>
+  <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/Installation-Guide-%E2%80%90-Arch-Linux/Installation-Arch-Linux">Arch Linux / Manjaro</a></li>
+  <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/Installation-Guide-%E2%80%90-Fedora-Linux/Installation-Fedora">Fedora / Red Hat based</a></li>
+  <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/Installation-Guide-%E2%80%90-openSUSE/Installation-openSUSE">openSUSE</a></li>
+  <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/Installation-Guide-%E2%80%90-NixOS/Installation-NixOS">NixOS</a></li>
+  <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/Installation-Guide-%E2%80%90-Gentoo/Installation-Gentoo">Gentoo</a></li>
 </ul>
 
 <hr>
