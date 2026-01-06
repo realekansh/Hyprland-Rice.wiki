@@ -1,4 +1,4 @@
-## Hyprland-Rice
+## Hyprland Rice
 
 - [Home](Home)
 - [Supported Distributions](Supported-Distributions)
