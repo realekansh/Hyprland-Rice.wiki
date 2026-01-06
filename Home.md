@@ -1,7 +1,7 @@
 <h1>Hyprland Rice Wiki</h1>
 
 <p>
-Welcome to the <strong>HyprlandRice</strong> documentation.
+Welcome to the <strong>Hyprland Rice</strong> documentation.
 </p>
 
 <p>
