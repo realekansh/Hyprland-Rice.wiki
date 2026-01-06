@@ -56,4 +56,60 @@ When opening an issue, include:
 <ul>
   <li>Your Linux distribution and version</li>
   <li>The installer log file</li>
-  <li>A clea
+  <li>A clear description of the problem</li>
+  <li>What you expected to happen</li>
+</ul>
+
+<p>
+Issues without sufficient information may be closed.
+</p>
+
+<hr>
+
+<h2>What is not supported</h2>
+
+<p>
+Hyprland-Rice does not provide support for:
+</p>
+
+<ul>
+  <li>Unsupported Linux distributions</li>
+  <li>Running the installer on NixOS or Gentoo</li>
+  <li>Manually modified installer scripts</li>
+  <li>Heavily customized systems without logs</li>
+</ul>
+
+<p>
+This helps keep support focused and effective.
+</p>
+
+<hr>
+
+<h2>Community contributions</h2>
+
+<p>
+Improvements to documentation, package lists, and configuration files
+are welcome.
+</p>
+
+<p>
+If you plan to submit a pull request:
+</p>
+
+<ul>
+  <li>Keep changes focused and minimal</li>
+  <li>Test on a supported distribution if possible</li>
+  <li>Explain what the change improves</li>
+</ul>
+
+<hr>
+
+<h2>Navigation</h2>
+
+<ul>
+  <li><a href="../Home">Wiki Home</a></li>
+  <li><a href="../Installation">Installation</a></li>
+  <li><a href="../Packages">Packages</a></li>
+  <li><a href="../Logs,-Errors,-and-Bugs">Logs, Errors, and Bugs</a></li>
+  <li><a href="../Supported-Distributions">Supported Distributions</a></li>
+</ul>
