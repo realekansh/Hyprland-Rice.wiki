@@ -81,9 +81,9 @@ Before installing, make sure to follow the correct guide for your distribution:
 <h2>Navigation</h2>
 
 <ul>
-  <li><a href="../Home">Wiki Home</a></li>
-  <li><a href="../Installation">Installation</a></li>
-  <li><a href="../Packages">Packages</a></li>
-  <li><a href="../Logs,-Errors,-and-Bugs">Logs, Errors, and Bugs</a></li>
-  <li><a href="../Support">Support</a></li>
+  <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/Home">Wiki Home</a></li>
+  <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/Installation-Guide/Installation">Installation</a></li>
+  <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/Packages/Packages">Packages</a></li>
+  <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/Logs,-Errors,-and-Bugs/Logs,-Errors,-and-Bugs">Logs, Errors, and Bugs</a></li>
+  <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/Support/Support">Support</a></li>
 </ul>
