@@ -107,9 +107,9 @@ If you plan to submit a pull request:
 <h2>Navigation</h2>
 
 <ul>
-  <li><a href="../Home">Wiki Home</a></li>
-  <li><a href="../Installation">Installation</a></li>
-  <li><a href="../Packages">Packages</a></li>
-  <li><a href="../Logs,-Errors,-and-Bugs">Logs, Errors, and Bugs</a></li>
-  <li><a href="../Supported-Distributions">Supported Distributions</a></li>
+  <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/Home/Home">Wiki Home</a></li>
+  <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/Installation-Guide/Installation">Installation</a></li>
+  <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/Packages/Packages/Packages">Packages</a></li>
+  <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/Logs,-Errors,-and-Bugs/Logs,-Errors,-and-Bugs/Logs,-Errors,-and-Bugs">Logs, Errors, and Bugs</a></li>
+  <li><a href="https://github.com/realekansh/Hyprland-Rice/wiki/Supported-Distributions/Supported-Distributions/Supported-Distributions">Supported Distributions</a></li>
 </ul>
